@@ -12,9 +12,18 @@ Imagine the following file tree:
      └── file2.proto
 ```
 
+First, we try to [rewrite](https://github.com/utrack/pbtree/wiki/Rewriting-import-paths) the import.
+
+Imports in the full format are taken as-is.
 
 Relative and absolute-from-repo-root imports are resolved automatically, so in `file1.proto`:
 - `import "file2.proto";` or 
 - `import "/dir/file2.proto";`
 
 are rewritten automatically.
+
+Next, we try to rewrite it one more time, so `file2.proto` from the previous example can be rewritten as `curre.nt/project!/dir/file2.proto` as well.
+
+Discovery succeeds if we manage to actually find the file by its full import path.
+
+
