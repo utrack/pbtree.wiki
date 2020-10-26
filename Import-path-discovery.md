@@ -5,14 +5,14 @@ import "github.com/google/protobuf!/src/google/protobuf/timestamp.proto";
 ...
 ```
 
-Imagine the following file tree:
+For the following file tree:
 ```
 └── dir
      ├── file1.proto
      └── file2.proto
 ```
 
-First, we try to [rewrite](https://github.com/utrack/pbtree/wiki/Rewriting-import-paths) the import.
+First, we try to [rewrite](https://github.com/utrack/pbtree/wiki/Rewriting-import-paths) the import if there's any user-supplied rewrites.
 
 Imports in the full format are taken as-is.
 
